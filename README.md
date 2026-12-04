@@ -32,3 +32,40 @@ Google検索結果に紛れ込む量産型の詐欺サイト・スパムサイ�
 - **Planning & Direction:** Dreaming Factory（みずにゃん）
 - **Code Implementation:** Gemini
 - **License:** MIT License
+
+ーーー
+
+# Favicon Blocker for Google Search
+
+A browser extension that detects mass-produced scam and spam sites in Google Search results using **SHA-256 favicon hashes**, disables their links, and replaces them with harmless "tombstone (☠️)" cards.
+
+## Overview
+
+Mass-produced scam sites (such as fake online shops and phishing pages) frequently change their domain names and site titles, yet they almost always **reuse the exact same favicon image**.  
+This extension calculates the SHA-256 hash of favicons displayed in Google Search results in real time and immediately neutralizes any result that matches a registered malicious hash.
+
+## Key Features
+
+- **SHA-256 Favicon Hash Matching**  
+  Detects cloned scam sites sharing the same favicon image, regardless of domain or URL changes.
+- **Tombstone Mode (Link Disabling & Visual Blocking)**  
+  Replaces detected search results with `☠️` tombstone cards to prevent accidental clicks and visits to malicious websites.
+- **Whitelist Support**  
+  Allows you to exclude legitimate official domains (e.g., official retail websites) to prevent false positives.
+- **100% Local Processing & Privacy-Friendly**  
+  All hash calculations and blocking checks run entirely locally within your browser. No search history or browsing data is ever sent to external servers.
+
+## Installation & Links
+
+- **Firefox Add-ons (Available Now)**  
+  https://addons.mozilla.org/ja/firefox/addon/favicon-blocker-for-google/
+- **Chrome Web Store**  
+  Coming soon
+- **Article & Guide (Japanese / あそぶログ！)**  
+  https://asobu.blog/blog/favicon-blocker-for-google-search/
+
+## Credits & License
+
+- **Planning & Direction:** Dreaming Factory (mizunyan)
+- **Code Implementation:** Gemini
+- **License:** MIT License
