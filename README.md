@@ -1,0 +1,1 @@
+# Favicon-Blocker-for-Google-Search
