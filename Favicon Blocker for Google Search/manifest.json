@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "Favicon Blocker for Google Search",
+  "version": "1.2",
+  "description": "特定ファビコンの検索結果をワンクリックでブロック（一覧管理・公式ドメイン除外対応）",
+  "icons": {
+    "128": "icon.png"
+  },
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://www.google.com/*",
+    "https://www.google.co.jp/*",
+    "https://*.gstatic.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "ブロック済みファビコン一覧",
+    "default_icon": {
+      "128": "icon.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.google.com/search*",
+        "https://www.google.co.jp/search*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
